@@ -1,0 +1,5 @@
+{
+  "name": "HealthBuddy",
+  "description": "A web application prototype for users to monitor their personal health. This is a static prototype for visual presentation, featuring a homepage, a mock dashboard, a compatible devices page, a registration form, and a user profile.",
+  "requestFramePermissions": []
+}

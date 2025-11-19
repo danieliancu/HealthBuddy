@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HealthBuddy - Monitor Your Health</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --color-primary: 16 185 129; /* Emerald 500 */
+        --color-primary-light: 110 231 183; /* Emerald 300 */
+        --color-primary-dark: 4 120 87; /* Emerald 700 */
+        --color-secondary: 14 165 233; /* Sky 500 */
+        --color-background: 248 250 252; /* Slate 50 */
+        --color-surface: 255 255 255; /* White */
+        --color-on-surface: 30 41 59; /* Slate 800 */
+        --color-on-surface-secondary: 100 116 139; /* Slate 500 */
+      }
+      .dark {
+        --color-primary: 16 185 129;
+        --color-primary-light: 110 231 183;
+        --color-primary-dark: 5 150 105; /* Emerald 600 */
+        --color-secondary: 59 130 246; /* Blue 500 */
+        --color-background: 15 23 42; /* Slate 900 */
+        --color-surface: 30 41 59; /* Slate 800 */
+        --color-on-surface: 241 245 249; /* Slate 100 */
+        --color-on-surface-secondary: 148 163 184; /* Slate 400 */
+      }
+      body {
+        background-color: rgb(var(--color-background));
+        color: rgb(var(--color-on-surface));
+        transition: background-color 0.3s, color 0.3s;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                DEFAULT: 'rgb(var(--color-primary) / <alpha-value>)',
+                light: 'rgb(var(--color-primary-light) / <alpha-value>)',
+                dark: 'rgb(var(--color-primary-dark) / <alpha-value>)',
+              },
+              secondary: {
+                DEFAULT: 'rgb(var(--color-secondary) / <alpha-value>)',
+              },
+              background: 'rgb(var(--color-background) / <alpha-value>)',
+              surface: 'rgb(var(--color-surface) / <alpha-value>)',
+              'on-surface': 'rgb(var(--color-on-surface) / <alpha-value>)',
+              'on-surface-secondary': 'rgb(var(--color-on-surface-secondary) / <alpha-value>)',
+            },
+          },
+        },
+      };
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6",
+    "recharts": "https://aistudiocdn.com/recharts@^3.4.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-background text-on-surface">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
